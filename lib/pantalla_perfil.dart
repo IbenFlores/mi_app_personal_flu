@@ -44,9 +44,9 @@ class PantallaPerfil extends StatelessWidget {
             // Separador visual
             const Divider(height: 40, thickness: 1, indent: 20, endIndent: 20),
 
-            // --- Información de contacto (usando Fila y Íconos) ---
+            // --- Informacion de contacto (usando Fila y Íconos) ---
 
-            // Fila (Row) para Correo
+            // Fila para Correo
             const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -60,16 +60,13 @@ class PantallaPerfil extends StatelessWidget {
             ),
             const SizedBox(height: 10),
 
-            // Fila (Row) para Teléfono
+            // Fila para Telefono
             const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(Icons.phone_outlined, color: Colors.green),
                 SizedBox(width: 10),
-                Text(
-                  '+51 987 654 321', // <-- CAMBIA ESTO
-                  style: TextStyle(fontSize: 16),
-                ),
+                Text('+51 928 933 220', style: TextStyle(fontSize: 16)),
               ],
             ),
           ],
